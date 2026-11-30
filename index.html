@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoPonto | Cidade mais limpa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!---cabeçalho--->
+    <header>
+      <h1>
+    <span class="logo-icone">🗑️</span>
+    EcoPonto
+</h1>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href = "pages/mapa.html">Mapa</a>
+            <a href = "pages/denuncia.html">Denunciar</a>
+           <a href="pages/login.html" id="linkConta">Entrar</a>
+            </nav>
+
+            </header>
+
+   <!---conteudo principal--->
+   <main>
+    
+<section class="destaque">
+
+    <h2>Juntos por uma cidade mais limpa!</h2>
+
+    <p>
+        Ajude a identificar locais com descarte irregular
+        de lixo e contribua para um ambiente melhor.
+    </p>
+
+    <div class="botoes">
+        <a href="pages/denuncia.html">Fazer uma denúncia</a>
+
+        <a href="pages/mapa.html">Acessar o mapa</a>
+    </div>
+
+</section>
+
+
+    <!--- sobre o projeto-->
+    <section>
+        <h2>Como funciona o EcoPonto?</h2>
+        <p>
+            Os moradores podem informar locais onde existe descarte irregular de lixo.
+        </p>
+
+        <p>
+            Essas informações ajudam a identificar regiões que precisam de limpeza.
+        </p>
+    </section>
+
+    <!--- Acesso ao Mapa--->
+    <section>
+        <h2>Encontre o ponto de descarte irregular</h2>
+        <p>
+            Consulte o mapa e veja os locais registrados
+       </p>
+
+        <a href="pages/mapa.html">
+            Acessar o mapa
+        </a>
+    </section>
+
+    <!--- Importância do EcoPonto --->
+   
+<!-- Importância do EcoPonto -->
+
+<section class="importancia">
+
+    <h2>Por que o EcoPonto é importante?</h2>
+
+    <div class="beneficios">
+
+        <div class="beneficio">
+            <h3>Preservação ambiental</h3>
+            <p>
+                Ajudamos a manter ruas, praças e áreas verdes
+                livres do descarte irregular de lixo.
+            </p>
+        </div>
+
+        <div class="beneficio">
+            <h3>Participação da população</h3>
+            <p>
+                Qualquer morador pode contribuir informando
+                locais que precisam de limpeza.
+            </p>
+        </div>
+
+        <div class="beneficio">
+            <h3>Identificação de problemas</h3>
+            <p>
+                Facilitamos a localização de regiões que
+                precisam de atenção e limpeza.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!---Como ajudar?-->
+
+<section class="como-ajudar">
+
+    <h2>Como você pode ajudar?</h2>
+
+    <div class="passos">
+
+        <div class="passo">
+            <h3>01. Identifique</h3>
+            <p>
+                Encontre locais que apresentam descarte irregular de lixo em sua cidade.
+            </p>
+        </div>
+
+        <div class="passo">
+            <h3>02. Registre</h3>
+            <p>
+                Acesse a EcoPonto e informe onde está acontecendo o problema.
+            </p>
+        </div>
+        <div class="passo">
+            <h3>03. Contribua</h3>
+            <p>
+                Ajude a identificar regiões que precisam de atenção e limpeza.
+            </p>
+        </div>
+    </div>
+</section>
+
+   </main>
+
+   <!---rodapé--->
+   <footer>
+    <p>EcoPonto &copy; 2026 - todos os direitos reservados</p>
+    </footer>
+    
+    <script>
+    const usuarioLogado = JSON.parse(
+        localStorage.getItem('usuarioLogado')
+    );
+
+    const linkConta = document.getElementById('linkConta');
+
+    if (usuarioLogado) {
+        linkConta.textContent = 'Meu perfil';
+        linkConta.href = 'pages/perfil.html';
+    }
+</script>
+</body>
+</html>
